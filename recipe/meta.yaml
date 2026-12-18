@@ -1,13 +1,13 @@
 {% set name = "grplot" %}
-{% set version = "1.0.7" %}
+{% set version = "1.0.9" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/grplot-{{ version }}.tar.gz
-  sha256: ebbfc734a95bdaba5771e04f865529eaa891faef88a506afa9476054a1914d0f
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/grplot-{{ version }}.tar.gz
+  sha256: 91a8c4321688f3f2f5cac674b25751fa649b75135c038c25e4a16123f0ac5332
 
 build:
   noarch: python
